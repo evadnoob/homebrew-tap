@@ -1,6 +1,6 @@
 cask "miclevel" do
-  version "1.0.0"
-  sha256 "4bdc32bbf94e0fc86c303be678df34ac80c9fb41f11c1c2b1aec91228def1cb5"
+  version "1.0.1"
+  sha256 "318e2f7d6294b2ee3913f769eb722037f35e338badc7b677e10d9e23adeeed58"
 
   url "https://github.com/evadnoob/mic-input-level-manubar/releases/download/v#{version}/MicLevel-#{version}.zip"
   name "MicLevel"
